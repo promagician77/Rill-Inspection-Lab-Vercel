@@ -1,0 +1,26 @@
+{
+  "name": "rill",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "preview": "vite preview",
+    "test": "node --test test.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "type": "module",
+  "dependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vercel/functions": "^4.0.8",
+    "lucide-react": "^1.31.0",
+    "pg": "^8.23.1",
+    "react": "^19.2.6",
+    "react-dom": "^19.2.6",
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8"
+  },
+  "private": true
+}
